@@ -1,0 +1,6 @@
+{
+  "name": "ProcureProof AI",
+  "description": "Intelligent procurement verification and supplier intelligence platform. Every Purchase Verified. Every Discrepancy Explained.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
